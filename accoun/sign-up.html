@@ -16,11 +16,14 @@
   <body>
     
     <!-- header -->
+       <input type="checkbox" id="menu" hidden>
   <div class="page-home">
          <div class="header">
+        
       
 
-      <div class="main">
+     <div class="top-header">
+       <div class="main">
         <div class="header-main">
           <div class="head">
             <div class="header-logo">
@@ -49,7 +52,7 @@
               <input type="text" class="header-search-input" placeholder="Search"></input>
               <img src="./icon/gg_search.svg" alt="icon">
             </div>
-             <a href="/Account2/ac-tag1.html" class="acc"><img src="./icon/mingcute_user-4-line.svg" alt="">
+             <a href="/f8-zoom-module-1/Account2/ac-tag1.html" class="acc"><img src="./icon/mingcute_user-4-line.svg" alt="">
               <span>Tài khoản</span></a>
           </div>
         </div>
@@ -59,17 +62,17 @@
           <div class="nav">
              <img src="./img2/Vector.svg" alt="33" class="square">
             <div class="list">
-              <a href="Homework/Home/home.html" class="header-menu">Trang chủ</a>
+              <a href="/f8-zoom-module-1/Home/home.html" class="header-menu">Trang chủ</a>
               <div class="header-menu-item">
-                 <a class="card">
+                 <a href="/f8-zoom-module-1/Collection/collection.html" class="card">
                   <span>Card voucher</span>
                    <i class="fa-solid fa-chevron-down"></i>
                 </a>
-              <a href="Homework/accoun/sign-up.html/Naptien/nap-tien-tag1.html" class="top-us">
+              <a href="/f8-zoom-module-1/Naptien/nap-tien-tag1.html" class="top-us">
                   <span>Top-Up</span>
                    <i class="fa-solid fa-chevron-down"></i>
               </a> 
-              <a href="/accoun/sign-up.html" class="contact-us">
+              <a href="/f8-zoom-module-1/accoun/sign-up.html" class="contact-us">
 
                         <span>Contact-us</span>
                    <i class="fa-solid fa-chevron-down"></i>
@@ -102,7 +105,7 @@
           <hr>
           <div class="list-select">
             <div class="box">
-              <a class="title-small">Card voucher</a>
+              <a href="/f8-zoom-module-1/Collection/collection.html" class="title-small">Card voucher</a>
                <i class="fa-solid fa-chevron-down"></i>
             </div>
             <div class="box">
@@ -115,7 +118,11 @@
             </div>
           </div>
       </div>
+     </div>
         </div>
+
+
+
     <div class="background-head">
         <img src="./img2/Mask group.svg" alt="img" class="img1">
             <img src="./img2/Group 21946.svg" alt="img2" class="img2">
@@ -123,13 +130,16 @@
 
 
     <!-- ============================================== -->
+     <input type="radio" name="part" id="page" hidden>
     <input type="radio" name="part" id="about" checked hidden />
     <input type="radio" name="part" id="terms-of-service" hidden />
     <input type="radio" name="part" id="privacy-policy" hidden />
     <input type="radio" name="part" id="warranty-policy" hidden />
     <input type="radio" name="part" id="faqs" hidden />
+  
     <div class="container">
-      <div class="content-heading">
+     <div class="body-container">
+       <div class="content-heading">
         <div class="main-heading">
           <h2>About Us</h2>
         </div>
@@ -176,6 +186,7 @@
       <div class="content-des">
         <div class="part-1">
           <h2>About Us</h2>
+          <label for="page" class="link-page"> <i class="fa-solid fa-chevron-left"></i>About Us</label>
 
           <div class="text">
             <p>
@@ -306,7 +317,8 @@ trình thanh toán đều được tự động hóa giúp khách hàng có th�
         </div>
         <!-- End part-1 -->
         <div class="part-2">
-            <h2>Privacy Policy</h2>
+          <h2>Privacy Policy</h2>
+            <label for="page" class="link-page"><i class="fa-solid fa-chevron-left"></i>Privacy Policy</label>
           <div class="box2">
           <p>Chính sách bảo mật</p>
 
@@ -424,6 +436,7 @@ hồi này, MuakeyShop sẽ xác nhận lại thông tin, có trách nhiệm tr�
         <!-- End part-2 -->
         <div class="part-3">
           <h2>Terms of Service</h2>
+          <label for="page" class="link-page"> <i class="fa-solid fa-chevron-left"></i>Terms of Service</label>
           <div class="box3">
             <p>Điều khoản dịch vụ Muakey</p>
 
@@ -587,6 +600,7 @@ D. Dcoin chỉ được sử dụng để mua hàng tại Muakey.com và không 
         <!-- End part-3 -->
         <div class="part-4">
           <h2>Warranty Policy</h2>
+          <label for="page" class="link-page"> <i class="fa-solid fa-chevron-left"></i>Warranty Policy</label>
          <div class="box4">
            <p>Chính sách bảo mật</p>
 
@@ -697,17 +711,19 @@ khi có yêu cầu của cơ quan pháp luật.
         <!-- End part-4 -->
         <div class="part-5">
           <h2>FQAs</h2>
+          <label for="page" class="link-page"><i class="fa-solid fa-chevron-left"></i>FQAs</label>
           <div class="img">
             <img src="./img2/Frame.svg" alt="icon">
           </div>
         </div>
         <!-- End part-5 -->
       </div>
+     </div>
     </div>
             <!-- End part-5 -->
-             <div class="footer">
-      <div class="footer-box">
-        <div class="footer-top">
+      <div class="footer">
+     <div class="footer-box">
+       <div class="footer-top">
         <div class="footer-column">
           <div class="footer-title">
             <h4>About us</h4>
@@ -789,8 +805,8 @@ khi có yêu cầu của cơ quan pháp luật.
          
           <div class="footer-comany">
              <h4>COMPANY</h4>
-          <a href="tel:0982636800" class="hotline">Hotline: <span>0982636800</span> (Các ngày trong tuần từ 8h đến 24h)</a>
-          <a href="mailto:abcs@gmail.com" class="email">Email: <span>abcs@gmail.com</span></a>
+          <div class="hotline">Hotline: <span>0982636800</span> (Các ngày trong tuần từ 8h đến 24h)</div>
+          <div class="email">Email: <span>abcs@gmail.</span></div>
         </div>
         <div class="logo-certification">
           <h4>certification</h4>
@@ -803,9 +819,9 @@ khi có yêu cầu của cơ quan pháp luật.
         </div>
       </div>
       <p class="footer-copy">© 2024 by NapThe. All Rights Reserved</p>
-      </div>
     </div>
-  </div>
+     </div>
+ </div>
   </body>
   </html>
 

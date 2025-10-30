@@ -19,7 +19,8 @@ input {
 .img2,
 .list-box-card,
 .home-menu,
-.img4 {
+.img4,
+.link-page {
   display: none;
 }
 /* ==================================== */
@@ -58,19 +59,23 @@ ul li {
   cursor: pointer;
 }
 .header {
-  position: fixed;
-  z-index: 999;
+  position: sticky;
   top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  /* width: 100%; */
+  left: 0;
+  right: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .page-home {
-  /* padding-top: 20px; */
   background-color: rgb(255, 251, 244);
-  width: 1200px;
+  /* width: 1440px; */
   margin: 0 auto;
-  margin-top: 140px;
+  /* margin-top: 160px; */
+}
+.header .top-header {
+  width: 100%;
 }
 .header-hotline {
   color: rgba(92, 92, 92, 1);
@@ -83,8 +88,9 @@ ul li {
   background: #ed5a25;
 }
 .main {
-  width: 1440px;
+  width: 100%;
   margin: 0 auto;
+  background: rgba(237, 90, 37, 1);
   /* background: #ed5a25; */
 }
 .text-list {
@@ -104,11 +110,12 @@ ul li {
 .header-main .head {
   display: flex;
   justify-content: space-between;
-  width: 1200px;
+  width: 88%;
   margin: 0 auto;
   align-items: center;
 }
 .header-nav .nav {
+  width: 88%;
   /* justify-content: space-between; */
   /* width: 1440px; */
   /* margin: 0 auto; */
@@ -161,14 +168,17 @@ ul li {
   color: #ffffff;
 }
 .header .header-main {
-  background: rgba(237, 90, 37, 1);
   width: 100%;
+  max-width: 1400px;
   height: 95px;
   display: flex;
   align-items: center;
+  margin: 0 auto;
 }
 .header .text-list {
+  width: 100%;
   background: #ffffff;
+  box-shadow: 0 3px 5px #c8c1c1;
 }
 .header .header-top-right {
   display: flex;
@@ -275,6 +285,9 @@ ul li {
   right: 13px;
 }
 .header .header-nav {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
   height: 54px;
   display: flex;
   align-items: center;
@@ -501,50 +514,56 @@ ul li {
 }
 .background-head {
   margin: 0 auto;
-  width: 1200px;
+  max-width: 1400px;
+  width: 100%;
 }
 .img1 {
-  width: 1200px;
+  width: 100%;
 }
 .container {
   overflow: hidden;
-  width: 1200px;
-  height: 711px;
   margin: 0 auto;
   display: flex;
-  margin-top: -80px;
+  margin-top: -160px;
+  justify-content: center;
+  max-width: 1400px;
+  width: 100%;
+}
+.container .body-container {
+  width: 88%;
+  display: flex;
   justify-content: space-between;
 }
 .container-left {
-  width: 366px;
-  height: 628px;
+  width: 30%;
+  /* height: 628px; */
   background-color: rgba(255, 255, 255, 1);
   border-radius: 20px;
   border: 1px solid rgba(229, 229, 229, 1);
 }
 .container-left .avatar {
   /* margin: 58px auto 24px; */
-  padding: 56px 97px 24px 97px;
   position: relative;
-}
-.container-left .avatar {
   margin: 0 auto;
 }
+.container-left .avatar img {
+  width: 60%;
+  margin: 20px 20%;
+}
 .container-left .avatar .cam {
-  width: 24px;
-  height: 24px;
+  width: 13%;
   border-radius: 50%;
   padding: 5px;
   background: rgba(237, 90, 37, 1);
   box-shadow: 0 0 0 4px white;
   position: absolute;
   bottom: 0;
-  bottom: 39px;
-  right: 116px;
+  bottom: 10px;
+  right: 14px;
 }
 .line {
   position: relative;
-  width: 274px;
+  width: 90%;
   height: 1px;
   margin: 40px auto;
   /* background: #e0e0e0; */
@@ -599,8 +618,8 @@ ul li {
   color: rgba(50, 50, 50, 1);
 }
 .function {
-  width: 259px;
-  height: 162px;
+  width: 70%;
+  /* height: 162px */
   margin-top: 41px;
   margin-left: 35px;
 }
@@ -609,8 +628,8 @@ ul li {
 .part-3,
 .part-4,
 .part-5 {
-  width: 259px;
-  height: 42px;
+  width: 100%;
+  padding: 10px;
   border-radius: 20px;
   display: flex;
   align-items: center;
@@ -673,7 +692,7 @@ ul li {
   color: #ed5a25;
 }
 .container-right {
-  width: 803px;
+  width: 68%;
   height: 711px;
   opacity: 1;
   border-width: 1px;
@@ -688,7 +707,7 @@ ul li {
   justify-content: space-between;
   align-items: center;
   margin: 0 auto;
-  width: 624px;
+  width: 90%;
   height: 24px;
   font-family: Quicksand;
   font-weight: 600;
@@ -710,12 +729,12 @@ ul li {
   line-height: 1;
 }
 .bank .list-status {
-  width: 373px;
-  height: 24px;
+  width: 74%;
   opacity: 1;
   gap: 12px;
 }
 .bank .list-status .btn1 {
+  width: 23%;
   background-color: #fff;
   color: #333;
   border: none;
@@ -739,14 +758,14 @@ ul li {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 704px;
+  width: 84%;
   height: 40px;
   margin: 9px auto;
   position: relative;
 }
 .container-right .recharge input {
   background-color: rgba(233, 233, 233, 1);
-  width: 578px;
+  width: 77%;
   height: 40px;
   opacity: 1;
   border-width: 1px;
@@ -779,7 +798,7 @@ ul li {
 }
 .container-right .bank {
   margin: 42px auto;
-  width: 704px;
+  width: 85%;
   height: 342px;
   border-radius: 20px;
   border-width: 1px;
@@ -793,13 +812,16 @@ ul li {
   margin-top: 20px;
   margin-left: 24px;
   display: flex;
-  width: 434px;
+  width: 60%;
   height: 40px;
   opacity: 1;
   justify-content: space-between;
 }
+.container-right .bank .body-form .all {
+  width: 100%;
+}
 .container-right .bank .body-form .choose {
-  width: 180px;
+  width: 100%;
   height: 40px;
   border-radius: 10px;
   border-width: 1px;
@@ -811,7 +833,7 @@ ul li {
 }
 
 .container-right .bank .body-form input {
-  width: 238px;
+  width: 100%;
   height: 40px;
   border-radius: 10px;
   border-width: 1px;
@@ -821,6 +843,7 @@ ul li {
   border: 1px solid rgba(233, 233, 233, 1);
 }
 .container-right .bank .body-form .date {
+  width: 100%;
   position: relative;
 }
 .container-right .bank .body-form .date i {
@@ -834,7 +857,7 @@ ul li {
   margin: 31px auto;
 }
 .bank .box-status table {
-  width: 653px;
+  width: 90%;
   height: 172px;
   border-top-left-radius: 10px;
   border-top-right-radius: 10px;
@@ -869,7 +892,8 @@ ul li {
 }
 /* =============================================================== */
 .footer {
-  height: 531.0001220703125px;
+  height: 100%;
+  max-width: 1400px;
   background: rgba(255, 255, 255, 1);
   overflow: hidden;
   margin: 0 auto;
@@ -877,18 +901,20 @@ ul li {
   align-items: center;
   justify-content: center;
 }
+.footer .footer-box {
+  max-width: 1400xp;
+  width: 100%;
+}
 .footer .footer-top {
-  width: 1184px;
-  height: 205.421875px;
-  margin: 69px 128px;
+  width: 88%;
+  margin: 20px auto;
   display: flex;
   justify-content: space-between;
   /* padding: 69px; */
 }
 .footer .footer-bottom {
-  width: 987px;
-  height: 115px;
-  margin-left: 128px;
+  width: 88%;
+  margin: 0 auto;
 }
 .footer-column .footer-title {
   font-family: Manrope;
@@ -958,8 +984,8 @@ ul li {
   font-weight: 500;
   font-style: Medium;
   font-size: 1.1rem;
-  width: 1440px;
-  height: 50px;
+  width: 100%;
+  /* height: 50px; */
   color: rgba(144, 144, 144, 1);
   text-align: center;
   background: rgba(255, 244, 241, 1);

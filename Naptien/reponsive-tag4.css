@@ -1,11 +1,52 @@
-@media (max-width: 429.98px) {
+@media screen and (max-width: 991.89px) {
+  .container .body-container {
+    margin-top: 60px;
+  }
+}
+@media screen and (max-width: 767.89px) {
+  .container .body-container {
+    margin-top: 100px;
+  }
+  .function {
+    margin-left: 0;
+    width: 100%;
+  }
+  .header-main .header-search {
+    display: none;
+  }
+  /* .container-left {
+    display: none;
+  } */
+  .container-right {
+    width: 68%;
+  }
+  .footer-top {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+  .footer-column {
+    width: 40%;
+    margin-top: 30px;
+  }
+  .footer .footer-bottom .info {
+    display: block;
+  }
+  .footer .footer-top {
+    width: 70%;
+  }
+  .footer .footer-bottom {
+    width: 70%;
+  }
+}
+@media (max-width: 576.89px) {
   .header .top,
   .main,
   .text-list .nav .list,
   .img1,
   .table-status,
   .box-status table,
-  .img3 {
+  .img3,
+  .container-right h3 {
     display: none;
   }
   .nav2,
@@ -16,8 +57,18 @@
   .img2,
   .list-box-card,
   .home-menu,
-  .img4 {
+  .img4,
+  .link-page {
     display: block;
+  }
+  .link-page {
+    font-size: 2rem;
+    display: block;
+    color: rgba(50, 50, 50, 1);
+    margin: 20px 20px 40px;
+  }
+  .link-page i {
+    color: rgba(237, 90, 37, 1);
   }
   .header-hotline {
     font-family: Quicksand;
@@ -35,15 +86,14 @@
     height: 2px;
     border-width: 1.05px;
   }
+
   .page-home {
-    padding-top: 20px;
     background-color: rgb(255, 251, 244);
-    width: 1440px;
     margin: 0 auto;
-    margin-top: 100px;
   }
   .header .text-list {
-    width: 429px;
+    width: 100%;
+    max-width: 100%;
     height: 52px;
     background: rgba(237, 90, 37, 1);
   }
@@ -88,6 +138,7 @@
     align-items: center;
   }
   .home-menu .list-select .box .title-small {
+    width: 100%;
     font-family: Quicksand;
     font-weight: 600;
     font-style: SemiBold;
@@ -148,14 +199,12 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 210px;
-    width: 429px;
     height: 54px;
     margin: 0 auto;
     background-color: rgba(255, 255, 255, 1);
   }
   .nav2 img {
-    margin-left: 14px;
+    margin-left: 34px;
   }
   .nav2 .icon2 {
     margin-right: 12px;
@@ -164,29 +213,34 @@
     margin-left: 20px;
   }
   .background-head {
-    width: 430px;
     height: 421px;
     margin: 0 auto;
+  }
+  .background-head img {
+    width: 100%;
   }
   .container {
     position: relative;
     margin-top: -350px;
     display: block;
-    height: 600px;
     /* margin: 0 auto; */
+  }
+  .container .body-container {
+    width: 88%;
+    margin: 0 auto;
   }
   .container .container-left {
     display: none;
   }
   .container .container-right {
-    width: 403px;
+    width: 100%;
     height: 567px;
     margin: 0 auto;
   }
   .footer {
     margin: 0 auto;
-    height: 867px;
-    width: 398px;
+    /* height: 867px; */
+    /* width: 398px; */
   }
   .footer-box {
     /* margin: 0 auto; */
@@ -196,9 +250,8 @@
     /* width: 365px; */
   }
   .footer .footer-top {
-    padding-top: 40px;
     margin: 10px auto;
-    width: 365px;
+    width: 88%;
   }
   .footer-top {
     flex-wrap: wrap;
@@ -209,21 +262,9 @@
     /* gap: 10px; */
   }
 
-  .footer-column:nth-child(1) {
-    width: 99px;
-    height: 179px;
-  }
-  .footer-column:nth-child(2) {
-    width: 192px;
-    height: 179px;
-  }
-  .footer-column:nth-child(3) {
-    width: 159px;
-    height: 174.55555725097656px;
-  }
-  .footer-column:nth-child(4) {
-    width: 192px;
-    height: 176.20248413085938px;
+  .footer-column {
+    margin-top: 20px;
+    width: 40%;
   }
   .icon-buy img {
     top: -4px;
@@ -238,8 +279,8 @@
     max-width: 40%;
   }
   .footer .footer-bottom {
-    margin: 280px auto 0;
-    width: 429px;
+    margin: 28px auto 0;
+    width: 88%;
     height: 200px;
 
     opacity: 1;
@@ -250,16 +291,14 @@
   }
   .footer-bottom .footer-comany {
     margin: 0 auto;
-    width: 365px;
     height: 115px;
   }
   .footer-bottom .logo-certification {
-    width: 365px;
     height: 115px;
-    margin: 0 auto;
+    margin: 0 auto 0;
   }
   .footer .footer-copy {
-    width: 429px;
+    width: 100%;
     height: 64px;
     /* background-color: red; */
   }

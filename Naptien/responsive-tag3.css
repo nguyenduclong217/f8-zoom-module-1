@@ -1,4 +1,60 @@
-@media (max-width: 429.98px) {
+@media screen and (max-width: 991.89px) {
+  .products-new .product .product-card:nth-child(5) {
+    display: none;
+  }
+  .container .body-container {
+    margin-top: -60px;
+    margin: 0 auto;
+    margin-top: 60px;
+  }
+  .products-new .product .product-card {
+    width: 24%;
+  }
+  .container-right .recharge span {
+    right: 121px;
+  }
+}
+@media screen and (max-width: 767.89px) {
+  .container .body-container {
+    margin-top: 100px;
+  }
+  .container-left,
+  .header-main .header-search,
+  .container-right h2 {
+    display: none;
+  }
+  .link-page {
+    display: block;
+    font-size: 2rem;
+    margin: 20px 20px 40px;
+    color: rgba(50, 50, 50, 1);
+  }
+  .link-page i {
+    color: rgba(237, 90, 37, 1);
+    margin-left: 10px;
+  }
+  .container-right {
+    width: 100%;
+  }
+  .footer-top {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+  .footer-column {
+    width: 40%;
+    margin-top: 30px;
+  }
+  .footer .footer-bottom .info {
+    display: block;
+  }
+  .footer .footer-top {
+    width: 70%;
+  }
+  .footer .footer-bottom {
+    width: 70%;
+  }
+}
+@media (max-width: 576.89px) {
   .header .top,
   .main,
   .text-list .nav .list,
@@ -21,6 +77,9 @@
   body {
     /* width: 1400px; */
   }
+  .container .body-container {
+    width: 88%;
+  }
   .header-hotline {
     font-family: Quicksand;
     font-weight: 600;
@@ -38,14 +97,12 @@
     border-width: 1.05px;
   }
   .page-home {
-    padding-top: 20px;
     background-color: rgb(255, 251, 244);
-    width: 1440px;
     margin: 0 auto;
-    margin-top: 100px;
   }
   .header .text-list {
-    width: 429px;
+    width: 100%;
+    max-width: 100%;
     height: 52px;
     background: rgba(237, 90, 37, 1);
   }
@@ -59,11 +116,11 @@
     margin-left: 16px;
   }
   .home-menu {
-    margin-top: -110px;
-    position: relative;
+    top: 0;
+    position: absolute;
     display: none;
-    width: 341px;
-    height: 934px;
+    width: 80%;
+    height: 100vh;
     background-color: rgba(255, 255, 255, 1);
     z-index: 999;
     transition: translate 0.3s;
@@ -90,6 +147,7 @@
     align-items: center;
   }
   .home-menu .list-select .box .title-small {
+    width: 100%;
     font-family: Quicksand;
     font-weight: 600;
     font-style: SemiBold;
@@ -150,14 +208,12 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 210px;
-    width: 429px;
     height: 54px;
     margin: 0 auto;
     background-color: rgba(255, 255, 255, 1);
   }
   .nav2 img {
-    margin-left: 14px;
+    margin-left: 34px;
   }
   .nav2 .icon2 {
     margin-right: 12px;
@@ -166,14 +222,15 @@
     margin-left: 20px;
   }
   .background-head {
-    width: 430px;
     height: 421px;
     margin: 0 auto;
   }
+  .background-head img {
+    width: 100%;
+  }
   .container {
     display: block;
-    width: 410px;
-    height: 981px;
+    height: 1024px;
     margin: 0 auto;
     margin-top: -350px;
     position: relative;
@@ -182,8 +239,8 @@
     display: none;
   }
   .container .container-right {
-    height: 969px;
-    width: 410px;
+    height: auto;
+    width: 100%;
     /* background-color: blue; */
   }
   .container .container-right h2 {
@@ -198,12 +255,11 @@
     margin: 37px 19px;
   }
   .container .container-right .recharge {
-    width: 378px;
     height: 40px;
     display: block;
   }
   .container .container-right .recharge input {
-    width: 378px;
+    width: 100%;
     height: 40px;
   }
   .container .container-right .recharge span {
@@ -220,7 +276,6 @@
   }
   .container-right .bank {
     margin-top: 80px;
-    width: 359px;
     height: 679px;
     angle: 0 deg;
     opacity: 1;
@@ -236,47 +291,46 @@
     /* background-color: brown; */
   }
   .container-right .bank .head-form .list-status {
-    width: 312.5px;
+    width: 100%;
     height: 25px;
   }
   .container-right .bank .head-form .list-status .btn1 {
-    width: 74.58333587646484px;
+    width: 23%;
     height: 25px;
     padding: 3px;
   }
   .container-right .bank .body-form {
     margin-top: 43px;
-    width: 312px;
+    width: 87%;
     height: 89px;
     display: block;
   }
   .container-right .bank .body-form .choose {
     padding: 10px;
-    width: 312px;
     height: 40px;
     margin-bottom: 15px;
   }
   .container-right .bank .body-form .date input {
-    width: 312px;
     height: 40px;
     /* background-color: blue; */
   }
   .list-box-card {
-    height: 450px;
-    width: 316px;
+    height: auto;
+    width: 90%;
     margin: 0 auto;
   }
+
   .list-box-card .info-car {
     background-color: rgba(255, 255, 255, 1);
     margin-top: 16px;
-    width: 316px;
+    width: 100%;
     height: 132px;
     border: 1px solid rgba(233, 233, 233, 1);
     border-radius: 10px;
   }
   .list-box-card .info-car p {
     margin: 10px auto;
-    width: 280px;
+    width: 90%;
     display: flex;
     justify-content: space-between;
     font-family: Quicksand;
@@ -291,45 +345,27 @@
   }
   .footer {
     margin: 0 auto;
-    height: 867px;
-    width: 398px;
   }
   .footer-box {
-    /* margin: 0 auto; */
+    width: 88%;
     display: flex;
     flex-direction: column;
     align-items: center;
     /* width: 365px; */
   }
   .footer .footer-top {
-    padding-top: 40px;
     margin: 10px auto;
-    width: 365px;
+    width: 88%;
   }
   .footer-top {
     flex-wrap: wrap;
     justify-content: space-evenly;
-    max-width: 300px;
-    max-height: 500.610351562px;
     /* background-color: blueviolet; */
     /* gap: 10px; */
   }
 
-  .footer-column:nth-child(1) {
-    width: 99px;
-    height: 179px;
-  }
-  .footer-column:nth-child(2) {
-    width: 192px;
-    height: 179px;
-  }
-  .footer-column:nth-child(3) {
-    width: 159px;
-    height: 174.55555725097656px;
-  }
-  .footer-column:nth-child(4) {
-    width: 192px;
-    height: 176.20248413085938px;
+  .footer-column {
+    width: 40%;
   }
   .icon-buy img {
     top: -4px;
@@ -344,9 +380,9 @@
     max-width: 40%;
   }
   .footer .footer-bottom {
-    margin: 280px auto 0;
-    width: 429px;
+    margin: 28px auto 0;
     height: 200px;
+    width: 88%;
 
     opacity: 1;
   }
@@ -356,16 +392,13 @@
   }
   .footer-bottom .footer-comany {
     margin: 0 auto;
-    width: 365px;
     height: 115px;
   }
   .footer-bottom .logo-certification {
-    width: 365px;
     height: 115px;
     margin: 0 auto;
   }
   .footer .footer-copy {
-    width: 429px;
     height: 64px;
     /* background-color: red; */
   }
